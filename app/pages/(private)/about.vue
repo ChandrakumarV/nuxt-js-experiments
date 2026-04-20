@@ -1,11 +1,9 @@
 <template>
-  <div>About</div>
-
-  <p>How are you guys</p>
+  <div>This is a About</div>
 </template>
 
 <script setup lang="ts">
-// definePageMeta({
-//   layout: "desktop-base",
-// });
+definePageMeta({
+  layout: { name: "default", props: { title: "About" } },
+});
 </script>
